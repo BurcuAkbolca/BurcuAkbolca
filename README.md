@@ -1,16 +1,16 @@
-## Hi there 👋
+### Merhaba, Ben Burcu Akbolca 👋
 
-<!--
-**BurcuAkbolca/BurcuAkbolca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Yönetim Bilişim Sistemleri (YBS)** öğrencisiyim. İşletme süreçlerini teknoloji, veri ve kullanıcı gizliliği odağıyla iyileştirmeye odaklanıyorum.
 
-Here are some ideas to get you started:
+#### 🔍 İlgi Alanlarım
+* 📊 **Veri Analizi & İş Zekası:** Verilerden anlamlı iş içgörüleri çıkarmak
+* 💻 **Yazılım & Veritabanı:** İş süreçlerini otomatize eden uygulamalar geliştirmek
+* 📋 **İş Analizi & Ürün Yönetimi:** İşletme ihtiyaçlarını teknik çözümlere dönüştürmek
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Öğrendiğim Araçlar ve Teknolojiler
+* **Programlama & Veri:** Python, SQL, Pandas
+* **Veritabanı:** SQLite, PostgreSQL
+* **Analiz & İş Süreçleri:** Excel, İş Analizi, Sistem Tasarımı, Git & GitHub
+
+#### 🚀 Öne Çıkan Projem
+* **[Kampüs Kafe Akıllı Bardak Altlığı Sistemi](https://github.com):** Kafeler için KVKK dostu (kamerasız) akıllı bardak altlığı, otomatik stok düşümü ve satış analizini tek çatıda birleştiren uçtan uca YBS projem.
